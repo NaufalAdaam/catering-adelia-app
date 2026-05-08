@@ -5,8 +5,11 @@ import { images, offers } from "@/constants";
 import { Fragment } from "react";
 import cn from 'clsx';
 import CardButton from "@/components/CardButton";
+import useAuthStore from '@/store/auth.store';
 
 export default function Index() {
+  const { user } = useAuthStore();
+
   return (
     <SafeAreaView className="flex-1 bg-white">
       <FlatList
